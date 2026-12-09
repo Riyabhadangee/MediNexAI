@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # NediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
+=======
+# MediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
+>>>>>>> 52911f292991cd26f1200558bd5d3176cde7fb12
 
 
 **Architecture**: Graph Attention Network v2 (Multi-head, multiple layers)  
@@ -32,4 +36,8 @@ I integrate it with streamlit application with manual drugs entry  automated OCR
 - `dataset/cardio_base.csv` - 70,000 patient records
 - Used for risk profiling validation
 - Statistics displayed in app sidebar
+<<<<<<< HEAD
 - Proves meaningful dataset integration
+=======
+- Proves meaningful dataset integration
+>>>>>>> 52911f292991cd26f1200558bd5d3176cde7fb12
