@@ -39,4 +39,3 @@ I integrate it with streamlit application with manual drugs entry  automated OCR
 - Proves meaningful dataset integration
 =======
 - Proves meaningful dataset integration
->>>>>>> 52911f292991cd26f1200558bd5d3176cde7fb12
