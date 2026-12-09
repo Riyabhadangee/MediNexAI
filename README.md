@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
 
 # MediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
