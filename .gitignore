@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -7,12 +8,11 @@ __pycache__/
 env/
 venv/
 ENV/
-.venv
-.condaenv3.11
+.venv/
+.condaenv3.11/
 
 # Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb
+.ipynb_checkpoints/
 
 # IDEs
 .vscode/
