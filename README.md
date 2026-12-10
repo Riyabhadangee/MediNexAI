@@ -1,4 +1,4 @@
-# NediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
+# MediNexAI: Graph Attention Network for Predicting Drug-Drug Interactions in  Cardiovascular Polypharmacy
 
 
 **Architecture**: Graph Attention Network v2 (Multi-head, multiple layers)  
