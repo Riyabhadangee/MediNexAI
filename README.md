@@ -6,7 +6,7 @@
 
 As per the World Heart Report 2025, Cardiovascular disease (CVD) remains the leading cause of death globally, with a projected 20.5 million deaths in 2025, rising to 35.6 million by 2050. And the cardiovascular treatment experiences some of the highest rates of adverse drug reactions (ADRs) primarily due to **polypharmacy** the fact that heart patients typically require multiple simultaneous medications and according to recent _pharmacological studies_ indicating that over **_53%_** of these ADRs are potentially avoidable. ML models trained on massive amounts of therapeutically relevant data may help physicians make more informed clinical decisions before prescribing drugs.
 
-Existing DDI prediction systems rely on manually curated databases covering limited drugs and require manual mapping of new drugs, and memorise interactions instead of learning molecular patterns. I present **AushadhiNet-GATv2** , a graph neural network architecture that learns molecular-level interaction patterns from chemical structures
+Existing DDI prediction systems rely on manually curated databases covering limited drugs and require manual mapping of new drugs, and memorise interactions instead of learning molecular patterns. I present **MediNexAI** , a graph neural network architecture that learns molecular-level interaction patterns from chemical structures
 
 ## What it does
 MediNexAI is a graph neural network model that predicts drug-pair interactions with probability scores and classifies interaction types (potential adverse drug reactions) across 86 mechanisms. The system alerts physicians and patients before prescribing or taking medications, preventing harmful drug combinations.
